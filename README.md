@@ -336,6 +336,6 @@ There is no root-level `LICENSE` file in the repository. `backend/package.json` 
 
 Author contact details are not specified in the repository. Replace these placeholders with the project's preferred contact links:
 
-- **GitHub:** [YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
-- **LinkedIn:** [YOUR_LINKEDIN_PROFILE](https://www.linkedin.com/in/YOUR_LINKEDIN_PROFILE/)
-- **Email:** [your.email@example.com](mailto:your.email@example.com)
+- **GitHub:** [tanu-ved-shakya](https://github.com/tanu-ved-shakya)
+- **LinkedIn:** [Tanu Ved Shakya](https://www.linkedin.com/in/tanu-ved-shakya-/)
+- **Email:** [tanuvedshakya04@gmail.com](mailto:tanuvedshakya04@gmail.com)
