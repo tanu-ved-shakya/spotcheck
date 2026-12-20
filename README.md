@@ -140,8 +140,6 @@ The CV process and backend expect Redis at `localhost:6379`. The backend expects
 │   ├── redis_stream.py              # Redis Stream producer
 │   ├── seat_mapper.py               # Detection-to-seat scoring
 │   ├── temporal_smoother.py         # Occupancy/vacancy time thresholds
-│   ├── benchmark_fps.py             # Video inference and seat-mapping benchmark
-│   ├── benchmark_yolo.py            # CUDA availability probe
 │   ├── requirements.txt             # Ultralytics, OpenCV, and NumPy
 │   ├── test.jpg                     # Included sample scene image
 │   ├── test_video.mp4               # Video consumed by main.py
